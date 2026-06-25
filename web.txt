@@ -2,3 +2,5 @@ code line 1 in version 1
 code line 2 in version 1
 code line 3 in version 2
 code line 4 in version 2
+code line 5 in version 3
+code line 6 in version 3
